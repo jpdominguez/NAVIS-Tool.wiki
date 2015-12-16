@@ -1,5 +1,7 @@
 In this section we will describe the main software architecture. Aedat files, which are generated through the jAER software,  contain a stream of AER events. These events are described by two values: address (channel of the cochlea) and timestamp (time, μs, when the event was fired), following the address event structure shown in the image bellow.
 
+![](https://github.com/jpdominguez/NAVIS-Tool/blob/master/NAVIS/Wiki_Images/address_struct.PNG)
+
 Events are stored in the aedat file following the next structure:
 
 As can be seen, the address length can either be a 16 or a 32 bits value, depending on how the aedat file was saved. This will lead our software to work with two different classes, that use UInt16 and UInt32 as data types to store the address value, respectively. When a file is selected, the loading process adds each one of these objects (aedatEvent16 or aedatEvent32) to a list (aedatFileList), which will contain the entire information of the events fired in the aedat file when this process ends.
