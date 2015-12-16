@@ -2,7 +2,11 @@ In this section we will describe the main software architecture. Aedat files, wh
 
 ![](https://github.com/jpdominguez/NAVIS-Tool/blob/master/NAVIS/Wiki_Images/address_struct.PNG)
 
+8 most significant bits are not used, depending on the address size of the aedat file. Only 8 LSB are used: most significant bit to select left (‘0’) or right (‘1’) cochlea, 6 to determine the cochlea channel and the less significant bit to choose between the positive (‘0’) or negative (‘1’) event
+
 Events are stored in the aedat file following the next structure:
+
+![](https://github.com/jpdominguez/NAVIS-Tool/blob/master/NAVIS/Wiki_Images/aedat_struct.png)
 
 As can be seen, the address length can either be a 16 or a 32 bits value, depending on how the aedat file was saved. This will lead our software to work with two different classes, that use UInt16 and UInt32 as data types to store the address value, respectively. When a file is selected, the loading process adds each one of these objects (aedatEvent16 or aedatEvent32) to a list (aedatFileList), which will contain the entire information of the events fired in the aedat file when this process ends.
 
