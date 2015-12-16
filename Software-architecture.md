@@ -8,6 +8,6 @@ Next image shows aedatEvent16, aedatEvent32 and aedat32 classes. This last one i
 
 The main window of NAVIS is detailed below. It uses an aedat16 or an aedat32 object to execute the specific operation when a button in the GUI is clicked, in addition to other functionalities.
 
-cSettings is the class that manages tloading and saving process of NAVIS user settings. It consists on four subclasses (MainS, ToolsS, PdfS and ToolbarS), managing the settings for each tab in the [Settings window](https://github.com/jpdominguez/NAVIS-Tool/wiki/1.-Settings).
+cSettings is the class that manages the loading and saving process of NAVIS user settings. It consists on four subclasses (MainS, ToolsS, PdfS and ToolbarS), managing the settings for each tab in the [Settings window](https://github.com/jpdominguez/NAVIS-Tool/wiki/1.-Settings).
 
 We have presented the main software architecture and classes of NAVIS. There are a lot more, but most of them being UserControls or Windows for the GUI.
