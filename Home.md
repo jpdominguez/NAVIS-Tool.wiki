@@ -1,6 +1,6 @@
 ##NAVIS Tool wiki
 
-Welcome to the Neuromorphic Auditory Visualizer Tool wiki!
+Welcome to the Neuromorphic Auditory VISualizer Tool wiki!
 
 On the sidebar you will find some topics regarding the diverse functionalities of this software and how to use them properly.
 
