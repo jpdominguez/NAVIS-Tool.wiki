@@ -14,8 +14,12 @@ Events are stored in the aedat file following the next structure:
 <img align="center" src="https://github.com/jpdominguez/NAVIS-Tool/blob/master/NAVIS/Wiki_Images/aedat_struct.png">
 </p>
 <p align="justify">
-As can be seen, the address length can either be a 16 or a 32 bits value, depending on how the aedat file was saved. This will lead our software to work with two different classes, that use UInt16 or UInt32 as data types to store the address value, respectively. When a file is selected, the loading process adds each one of these objects (aedatEvent16 or aedatEvent32) to a list (aedatFileList), which will contain the entire information of the events fired in the aedat file when this process ends.
+As can be seen, the address length can either be a 16 or a 32 bits value, depending on how the aedat file was saved. This will lead our software to work with two different classes, that use UInt16 or UInt32 as data types to store the address value, respectively. When a file is selected, the loading process adds each one of these objects (aedatEvent16 or aedatEvent32) to a list (aedatFileList), which will contain the entire information of the events fired in the aedat file when this process ends. The next image shows a quick overview of the NAVIS' main system architecture.
 </p>
+<p align="center">
+<img title="NAVIS main system architecture" align="center" src="https://github.com/jpdominguez/NAVIS-Tool/blob/master/NAVIS/Wiki_Images/NAVIS%20main%20architecture.png">
+</p>
+
 <p align="justify">
 Next image shows aedatEvent16, aedatEvent32 and aedat32 classes. This last one implements the attribute aedatFileList that we presented before, among other functions that are able to compute the main NAVIS functionalities (sonogram, average activity, channels disparity, automatic and manual aedat splitter, etc).
 </p>
