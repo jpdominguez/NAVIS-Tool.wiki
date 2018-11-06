@@ -1,4 +1,3 @@
-##NAVIS Tool wiki
 <p align="justify">
 Welcome to the Neuromorphic Auditory VISualizer Tool wiki!
 </p>
